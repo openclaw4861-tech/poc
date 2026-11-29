@@ -39,7 +39,9 @@ function spineSize(book: Book) {
 }
 
 function coverUrl(book: Book, size: "M" | "L") {
-  return book.cover ? `https://covers.openlibrary.org/b/id/${book.cover}-${size}.jpg` : null;
+  if (book.cover) return `https://covers.openlibrary.org/b/id/${book.cover}-${size}.jpg`;
+  if (book.isbn) return `https://images-na.ssl-images-amazon.com/images/P/${book.isbn}.01.${size === "L" ? "L" : "M"}.jpg`;
+  return null;
 }
 
 const groups = Object.keys(GROUP_COLORS);
@@ -256,8 +258,8 @@ export default function Bookshelf() {
           ★ marks a re-read. Covers from{" "}
           <a href="https://openlibrary.org" className="underline hover:text-[#d9c7a6]">
             Open Library
-          </a>
-          ; spine thickness follows page count where it&apos;s known.
+          </a>{" "}
+          and Amazon; spine thickness follows page count where it&apos;s known.
         </p>
       </main>
 

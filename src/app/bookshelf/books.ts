@@ -1,5 +1,5 @@
 // Generated from the "Books" page in Roam (Reading Journey 2013-2026), Nov 29 2026.
-// Covers and page counts are from Open Library; books without a match have no cover id.
+// Covers and page counts are from Open Library, with Amazon (by ISBN-10) where Open Library has no cover.
 
 export interface Book {
   year: number;
@@ -9,6 +9,7 @@ export interface Book {
   group: string;
   note: string;
   cover?: number;
+  isbn?: string;
   pages?: number;
   olKey?: string;
   reread?: boolean;
@@ -33,7 +34,10 @@ export const books: Book[] = [
     "author": "Jim Rohn",
     "category": "Personal-Development",
     "group": "Personal Growth",
-    "note": "Classic self-improvement concepts that reinforce other personal development books. Solid foundation for improvement."
+    "note": "Classic self-improvement concepts that reinforce other personal development books. Solid foundation for improvement.",
+    "cover": 716820,
+    "pages": 121,
+    "olKey": "/works/OL1742212W"
   },
   {
     "year": 2013,
@@ -52,7 +56,10 @@ export const books: Book[] = [
     "author": "",
     "category": "Business/Process-Improvement",
     "group": "Lean & Operations",
-    "note": "Detailed exploration of three different methods for creating process maps. Very practical and actionable."
+    "note": "Detailed exploration of three different methods for creating process maps. Very practical and actionable.",
+    "cover": 2127374,
+    "pages": 320,
+    "olKey": "/works/OL9232893W"
   },
   {
     "year": 2013,
@@ -288,7 +295,9 @@ export const books: Book[] = [
     "author": "Karen Martin",
     "category": "Business/Lean",
     "group": "Lean & Operations",
-    "note": "How to create high-performing organizations. Clarity, Focus, Discipline, Engagement. Uses lean concepts throughout."
+    "note": "How to create high-performing organizations. Clarity, Focus, Discipline, Engagement. Uses lean concepts throughout.",
+    "isbn": "0071782370",
+    "olKey": "/works/OL16521840W"
   },
   {
     "year": 2016,
@@ -431,7 +440,9 @@ export const books: Book[] = [
     "category": "Creativity",
     "group": "Creativity",
     "note": "Great book on creativity and simplicity. \"What isn't there can often trump what is.\" Zen approach to innovation.",
-    "pages": 240
+    "isbn": "0071795618",
+    "pages": 240,
+    "olKey": "/works/OL16726744W"
   },
   {
     "year": 2017,
@@ -682,7 +693,10 @@ export const books: Book[] = [
     "author": "Stephen Covey Jr.",
     "category": "Leadership/Management",
     "group": "Leadership",
-    "note": "How trust accelerates everything in business and relationships."
+    "note": "How trust accelerates everything in business and relationships.",
+    "cover": 481352,
+    "pages": 384,
+    "olKey": "/works/OL8454218W"
   },
   {
     "year": 2018,
@@ -710,7 +724,9 @@ export const books: Book[] = [
     "category": "Business/Strategy",
     "group": "Business & Strategy",
     "note": "Four simple strategies for measuring execution. Another focus book on top goals.",
-    "pages": 256
+    "isbn": "1119116643",
+    "pages": 256,
+    "olKey": "/works/OL21571359W"
   },
   {
     "year": 2018,
@@ -728,7 +744,10 @@ export const books: Book[] = [
     "author": "",
     "category": "Creativity",
     "group": "Creativity",
-    "note": "Looking at things through different lens for creative ideas and solutions."
+    "note": "Looking at things through different lens for creative ideas and solutions.",
+    "isbn": "0997358718",
+    "pages": 154,
+    "olKey": "/works/OL30918934W"
   },
   {
     "year": 2018,
@@ -876,7 +895,10 @@ export const books: Book[] = [
     "author": "Jeff Sutherland",
     "category": "Business/Agile",
     "group": "Lean & Operations",
-    "note": "Good scrum book but the main Scrum book below is only one needed."
+    "note": "Good scrum book but the main Scrum book below is only one needed.",
+    "isbn": "1463578067",
+    "pages": 128,
+    "olKey": "/works/OL28215391W"
   },
   {
     "year": 2019,
@@ -1115,7 +1137,9 @@ export const books: Book[] = [
     "category": "Business/Lean",
     "group": "Lean & Operations",
     "note": "Healthcare executive guide to system transformation using lean principles.",
-    "pages": 205
+    "isbn": "0984884858",
+    "pages": 205,
+    "olKey": "/works/OL27694804W"
   },
   {
     "year": 2020,
@@ -1382,7 +1406,9 @@ export const books: Book[] = [
     "category": "Leadership/Management",
     "group": "Leadership",
     "note": "Creating environments where people can succeed and thrive.",
-    "pages": 192
+    "isbn": "0135094038",
+    "pages": 192,
+    "olKey": "/works/OL26343707W"
   },
   {
     "year": 2021,
@@ -1645,7 +1671,9 @@ export const books: Book[] = [
     "category": "Personal-Development",
     "group": "Personal Growth",
     "note": "Making the most of experience and mentoring others.",
-    "pages": 272
+    "isbn": "0241367719",
+    "pages": 272,
+    "olKey": "/works/OL21190335W"
   },
   {
     "year": 2021,
@@ -1868,7 +1896,9 @@ export const books: Book[] = [
     "category": "Leadership/Management",
     "group": "Leadership",
     "note": "Second book from Menlo Innovations on eliminating fear and elevating human energy.",
-    "pages": 288
+    "isbn": "0735218226",
+    "pages": 288,
+    "olKey": "/works/OL21184739W"
   },
   {
     "year": 2022,
@@ -2047,7 +2077,9 @@ export const books: Book[] = [
     "category": "Business/Strategy",
     "group": "Business & Strategy",
     "note": "Katie's recommendation for strategy deployment using healthcare examples.",
-    "pages": 200
+    "isbn": "0984884882",
+    "pages": 200,
+    "olKey": "/works/OL28174880W"
   },
   {
     "year": 2022,
@@ -2269,7 +2301,10 @@ export const books: Book[] = [
     "author": "",
     "category": "Business/Lean",
     "group": "Lean & Operations",
-    "note": "Lean concepts applied at Starbucks using Takt system for customer demand timing."
+    "note": "Lean concepts applied at Starbucks using Takt system for customer demand timing.",
+    "cover": 1121348,
+    "pages": 364,
+    "olKey": "/works/OL2920076W"
   },
   {
     "year": 2023,
@@ -2340,7 +2375,9 @@ export const books: Book[] = [
     "category": "Business/Innovation",
     "group": "Business & Strategy",
     "note": "Removing bureaucratic layers and building more engaging companies.",
-    "pages": 368
+    "isbn": "1633696022",
+    "pages": 368,
+    "olKey": "/works/OL21852302W"
   },
   {
     "year": 2023,
@@ -2541,7 +2578,10 @@ export const books: Book[] = [
     "author": "",
     "category": "Business/Quality",
     "group": "Lean & Operations",
-    "note": "Leadership team read. Management responsibility for systems and results."
+    "note": "Leadership team read. Management responsibility for systems and results.",
+    "cover": 4035546,
+    "pages": 289,
+    "olKey": "/works/OL4082802W"
   },
   {
     "year": 2024,
@@ -2916,7 +2956,9 @@ export const books: Book[] = [
     "author": "Whitney Johnson",
     "category": "Leadership/Management",
     "group": "Leadership",
-    "note": "How to grow your people to grow your company effectively."
+    "note": "How to grow your people to grow your company effectively.",
+    "isbn": "1647821150",
+    "olKey": "/works/OL25796151W"
   },
   {
     "year": 2024,
@@ -2967,7 +3009,9 @@ export const books: Book[] = [
     "author": "Oscar Trimboli",
     "category": "Communication",
     "group": "Psychology & Communication",
-    "note": "Deep listening skills for better communication and understanding."
+    "note": "Deep listening skills for better communication and understanding.",
+    "isbn": "1774581914",
+    "olKey": "/works/OL27172782W"
   },
   {
     "year": 2024,
@@ -2975,7 +3019,9 @@ export const books: Book[] = [
     "author": "Jeremy Utley and Perry Klebahn",
     "category": "Creativity",
     "group": "Creativity",
-    "note": "Stanford d.school approach to being more creative and generating more ideas."
+    "note": "Stanford d.school approach to being more creative and generating more ideas.",
+    "isbn": "1529146232",
+    "olKey": "/works/OL27413771W"
   },
   {
     "year": 2025,
@@ -3004,7 +3050,10 @@ export const books: Book[] = [
     "author": "",
     "category": "Technology/AI",
     "group": "Science & Technology",
-    "note": "Aria's Christmas gift on AI development and future predictions."
+    "note": "Aria's Christmas gift on AI development and future predictions.",
+    "cover": 13887397,
+    "pages": 304,
+    "olKey": "/works/OL21664000W"
   },
   {
     "year": 2025,
@@ -3110,7 +3159,9 @@ export const books: Book[] = [
     "category": "Business/Purpose",
     "group": "Business & Strategy",
     "note": "How to have more significant impact in the world around you.",
-    "pages": 152
+    "isbn": "6075696741",
+    "pages": 152,
+    "olKey": "/works/OL41899462W"
   },
   {
     "year": 2025,
@@ -3261,7 +3312,9 @@ export const books: Book[] = [
     "author": "Michael McQueen",
     "category": "Personal-Development",
     "group": "Personal Growth",
-    "note": "Breaking out of mental patterns and limitations."
+    "note": "Breaking out of mental patterns and limitations.",
+    "isbn": "1637557396",
+    "olKey": "/works/OL37583326W"
   },
   {
     "year": 2025,
@@ -3642,7 +3695,9 @@ export const books: Book[] = [
     "category": "Business/Innovation",
     "group": "Business & Strategy",
     "note": "What creative musicians teach about innovation. Liked playlist concept.",
-    "pages": 256
+    "isbn": "1541763076",
+    "pages": 256,
+    "olKey": "/works/OL25450359W"
   },
   {
     "year": 2025,
@@ -3740,7 +3795,9 @@ export const books: Book[] = [
     "author": "Pinky Cole",
     "category": "Business/Entrepreneurship",
     "group": "Business & Strategy",
-    "note": "Slutty Vegan founder's entrepreneurship advice and experience."
+    "note": "Slutty Vegan founder's entrepreneurship advice and experience.",
+    "isbn": "1400242851",
+    "olKey": "/works/OL36114118W"
   },
   {
     "year": 2025,
@@ -3852,7 +3909,9 @@ export const books: Book[] = [
     "author": "Peter Wohlleben",
     "category": "Science/Nature",
     "group": "Science & Technology",
-    "note": "Originally written in German by forest caretaker. Observations on how trees interact, pests, growth patterns, forest ecosystems."
+    "note": "Originally written in German by forest caretaker. Observations on how trees interact, pests, growth patterns, forest ecosystems.",
+    "isbn": "1778401406",
+    "olKey": "/works/OL37624856W"
   },
   {
     "year": 2025,
@@ -4045,6 +4104,8 @@ export const books: Book[] = [
     "category": "Business/Lean",
     "group": "Lean & Operations",
     "note": "Re-read. How to create high-performing organizations. Clarity, Focus, Discipline, Engagement. Uses lean concepts throughout.",
+    "isbn": "0071782370",
+    "olKey": "/works/OL16521840W",
     "reread": true
   },
   {
@@ -4089,7 +4150,9 @@ export const books: Book[] = [
     "author": "Jefferson Fisher",
     "category": "Communication",
     "group": "Psychology & Communication",
-    "note": "Audie Award Winner for 2026 in the business book category. As a lawyer, Fisher has great delivery and an interesting perspective on this topic."
+    "note": "Audie Award Winner for 2026 in the business book category. As a lawyer, Fisher has great delivery and an interesting perspective on this topic.",
+    "isbn": "0241805724",
+    "olKey": "/works/OL45987789W"
   },
   {
     "year": 2026,
@@ -4098,7 +4161,9 @@ export const books: Book[] = [
     "category": "History",
     "group": "History & Biography",
     "note": "Audie Award Winner for 2026 and runner-up for Audiobook of the Year. Tells the story of the development and eventual use of the Atom Bomb.",
-    "pages": 608
+    "isbn": "1668092409",
+    "pages": 608,
+    "olKey": "/works/OL44610235W"
   },
   {
     "year": 2026,
@@ -4375,7 +4440,9 @@ export const books: Book[] = [
     "author": "Lee Child and Andrew Child",
     "category": "Fiction",
     "group": "Fiction",
-    "note": "Another Reacher Book"
+    "note": "Another Reacher Book",
+    "isbn": "1804993689",
+    "olKey": "/works/OL45343528W"
   },
   {
     "year": 2026,
@@ -4395,7 +4462,9 @@ export const books: Book[] = [
     "author": "Matt Tenney",
     "category": "Leadership/Management",
     "group": "Leadership",
-    "note": "How do you get better engagement at work? He has 14 things that impact engagement. He gives you good guidance on how to impact these and have an impact on your employees."
+    "note": "How do you get better engagement at work? He has 14 things that impact engagement. He gives you good guidance on how to impact these and have an impact on your employees.",
+    "isbn": "1637745079",
+    "olKey": "/works/OL37620516W"
   },
   {
     "year": 2026,
@@ -4404,6 +4473,8 @@ export const books: Book[] = [
     "category": "Personal-Development",
     "group": "Personal Growth",
     "note": "",
+    "isbn": "1529925231",
+    "olKey": "/works/OL45346614W",
     "summary": "/briefs/book-summary-flourish.html"
   },
   {
@@ -4433,6 +4504,8 @@ export const books: Book[] = [
     "author": "Bill Burnett and Dave Evans",
     "category": "Personal-Development",
     "group": "Personal Growth",
-    "note": ""
+    "note": "",
+    "isbn": "1668225484",
+    "olKey": "/works/OL45347689W"
   }
 ];
