@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Construction Software Brief - 2026-12-02</title>
+    <style>
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; max-width: 800px; margin: 0 auto; padding: 20px; line-height: 1.6; }
+        h1 { color: #1a1a1a; border-bottom: 2px solid #007bff; padding-bottom: 10px; }
+        h2 { color: #333; margin-top: 30px; }
+        h3 { color: #555; }
+        .executive-summary { background: #f8f9fa; padding: 20px; border-left: 4px solid #007bff; margin: 20px 0; }
+        code { background: #f5f5f5; padding: 2px 6px; border-radius: 3px; }
+        pre { background: #f5f5f5; padding: 15px; border-radius: 8px; overflow-x: auto; }
+        a { color: #007bff; text-decoration: none; }
+        a:hover { text-decoration: underline; }
+        table { border-collapse: collapse; width: 100%; }
+        th, td { border: 1px solid #ddd; padding: 8px; text-align: left; }
+        th { background: #f5f5f5; }
+    </style>
+</head>
+<body>
+    <h1>Construction Software Brief</h1>
+    <p><em>December 02, 2026</em></p>
+    <p><strong>Weekly Construction Software Briefing</strong>
+<strong>Date:</strong> December 02, 2026**
+<strong>To:</strong> Steve Watts, CEO, Pacific Glazing Corporation (PGC)
+<strong>Re:</strong> Open-Source AEC Inflection — Evaluation Priorities for Glazing and Facades</p>
+
+<hr />
+
+<h2>1. Executive Summary</h2>
+
+<p>The AEC software stack has crossed a clear inflection point: browser-native open-source infrastructure is now mature enough to replace aging per-seat licensing models. ThatOpen's web-ifc has reached roughly 486,000 weekly npm downloads, making it the default engine for federated IFC review and fully displacing Autodesk Forge-dependent workflows. Simultaneously, agent-first authoring tools such as pascalorg/editor and solidcraft are moving capability from desktop CAD to autonomous pipelines, while production-ready reality-capture stacks and self-hosted project-management alternatives give mid-sized glazing contractors immediate, practical paths off proprietary platforms. For PGC, the priority this week is retiring PDF-based takeoffs in favor of model-based QTO and standing up a pilot for open-source field coordination.</p>
+
+<hr />
+
+<h2>2. Top 10 Software Developments</h2>
+
+<p><strong>1. ThatOpen/web-ifc Becomes Default IFC Infrastructure</strong>
+- <strong>GitHub:</strong> https://github.com/ThatOpen/web-ifc
+- <strong>What changed:</strong> The engine is now infrastructure-grade at ~486,000 weekly npm downloads, fully displacing Autodesk Forge and Navisworks for federated IFC review.
+- <strong>PGC relevance:</strong> Enables browser-native model interrogation for clash detection and scope verification without token costs or desktop licenses. Primary users: BIM coordinators and estimators.</p>
+
+<p><strong>2. @thatopen/components Enables Browser-Native QTO</strong>
+- <strong>GitHub:</strong> https://github.com/ThatOpen/engine_components
+- <strong>What changed:</strong> Production-ready components for model-based quantity takeoff and federated review in the browser.
+- <strong>PGC relevance:</strong> Allows PGC to retire PDF/Bluebeam takeoffs and Forge tokens on new projects. Primary users: estimators and preconstruction teams.</p>
+
+<p><strong>3. OpenProject Offers Self-Hosted Procore/ACC Alternative</strong>
+- <strong>GitHub:</strong> https://github.com/opf/openproject
+- <strong>What changed:</strong> At ~17,900 stars, with native BCF and IFC tags, it is now a viable pilot replacement for field-coordination SaaS.
+- <strong>PGC relevance:</strong> Self-hosted RFI, submittal, and issue tracking without per-seat SaaS costs. Primary users: project managers and field supervisors.</p>
+
+<p><strong>4. pascalorg/editor Advances Agent-First BIM Authoring</strong>
+- <strong>GitHub:</strong> https://github.com/pascalorg/editor
+- <strong>What changed:</strong> ~25,900-star browser-native, MCP-enabled authoring tool exporting IFC and STEP.
+- <strong>PGC relevance:</strong> Scan-to-BIM creation of as-built openings and retrofit geometry without Revit licenses. Primary users: BIM leads and detailing teams.</p>
+
+<p><strong>5. solidcraft Targets Fabrication-Grade Geometry Automation</strong>
+- <strong>GitHub:</strong> https://github.com/solidcraft/solidcraft
+- <strong>What changed:</strong> ~19,500-star agent-first geometry pipeline outputting STEP for fabrication.
+- <strong>PGC relevance:</strong> Generates custom bracket, anchor, and adapter geometry directly for shop equipment. Primary users: fabrication coordinators and field engineers.</p>
+
+<p><strong>6. OpenDroneMap → CloudCompare Pipeline Matures for Facade QA</strong>
+- <strong>GitHub:</strong> https://github.com/OpenDroneMap/ODM and https://github.com/CloudCompare/CloudCompare
+- <strong>What changed:</strong> End-to-end open-source photogrammetry and point-cloud processing is now production-grade.
+- <strong>PGC relevance:</strong> Curtain-wall panel flatness and plumb verification using drone capture and deviation analysis. Primary users: QA inspectors and field engineers.</p>
+
+<p><strong>7. X-AnyLabeling Democratizes Facade Defect Detection</strong>
+- <strong>GitHub:</strong> https://github.com/CVHub520/X-AnyLabeling
+- <strong>What changed:</strong> 11,080-star tool applies SAM-based annotation to site photos and point clouds.
+- <strong>PGC relevance:</strong> Gives PGC a practical path to train internal AI for sealant failure, gasket gaps, and glass breakage detection. Primary users: site superintendents and QC teams.</p>
+
+<p><strong>8. assimp Provides Vendor-Nutral Geometry Interoperability</strong>
+- <strong>GitHub:</strong> https://github.com/assimp/assimp
+- <strong>What changed:</strong> 13,347-star loader carries IFC among 40+ formats.
+- <strong>PGC relevance:</strong> Solves federation headaches when combining models from multiple authoring tools into a single review environment. Primary users: BIM coordinators.</p>
+
+<p><strong>9. FreeCAD Viable for Parametric Facade Detailing</strong>
+- <strong>GitHub:</strong> https://github.com/FreeCAD/FreeCAD
+- <strong>What changed:</strong> Mature parametric CAD suitable for facade panel detailing where a full Revit seat is unjustified.
+- <strong>PGC relevance:</strong> One-off custom panel and retrofit detail work without Autodesk licensing overhead. Primary users: drafters and detailers.</p>
+
+<p><strong>10. ifc.js Officially Deprecated; Migration to ThatOpen Complete</strong>
+- <strong>What changed:</strong> Legacy ifc.js stack is now at zero downloads, confirming the ecosystem has consolidated under ThatOpen.
+- <strong>PGC relevance:</strong> Any remaining internal pilots on ifc.js should be migrated immediately to web-ifc to avoid unmaintained dependencies.</p>
+
+<hr />
+
+<h2>3. Open Source Spotlight</h2>
+
+<table>
+<thead>
+<tr>
+  <th>Project</th>
+  <th>Setup Complexity</th>
+  <th>Maturity Assessment</th>
+  <th>Why PGC Should Evaluate</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><strong>OpenProject</strong> (https://github.com/opf/openproject)</td>
+  <td>Medium-High. Requires Docker or Linux server, SMTP configuration, and backup strategy.</td>
+  <td>High. Enterprise governance, 17.900 stars, active plugin ecosystem, native BCF/IFC support.</td>
+  <td>Direct self-hosted replacement for Procore/ACC field coordination and RFI tracking.</td>
+</tr>
+<tr>
+  <td><strong>X-AnyLabeling</strong> (https://github.com/CVHub520/X-AnyLabeling)</td>
+  <td>Medium. Python 3.9+ environment, PyTorch/ONNX runtime, optional CUDA for GPU acceleration.</td>
+  <td>Medium-High. 11.080 stars, leverages Meta's Segment Anything Model, active release cycle.</td>
+  <td>Build internal facade-defect datasets without vendor AI contracts or cloud upload requirements.</td>
+</tr>
+<tr>
+  <td><strong>@thatopen/components</strong> (https://github.com/ThatOpen/engine_components)</td>
+  <td>Low. npm/yarn install, runs in browser with minimal backend infrastructure.</td>
+  <td>High. Backed by web-ifc infrastructure, production-grade WebGL rendering, active ThatOpen community.</td>
+  <td>Immediate test of model-based QTO and federated review to replace PDF and Forge-based takeoffs.</td>
+</tr>
+</tbody>
+</table>
+
+<hr />
+
+<h2>4. Try It This Week</h2>
+
+<p><strong>Action A: Browser QTO with @thatopen/components</strong>
+Clone the ThatOpen engine_components repository and run the Vite-based QTO sample locally. Load the current project's architectural IFC and compare curtain-wall linear-foot quantities against the existing Bluebeam PDF takeoff. Time investment: ~2 hours.</p>
+
+<p><strong>Action B: Self-Hosted PM Pilot with OpenProject</strong>
+Deploy the official OpenProject Docker Compose file on an internal Ubuntu or Windows Docker machine. Import the active project's RFI log and test the built-in BCF-connected issue workflow for a single subcontractor package. Time investment: ~4 hours.</p>
+
+<p><strong>Action C: Facade Photo Annotation with X-AnyLabeling</strong>
+Download the latest release build, load 20 site photos from a recent unitized curtain-wall installation, and run the SAM auto-segmentation to label gasket gaps and sealant beads. Export the COCO-format dataset to assess whether in-house AI training is feasible for QC. Time investment: ~3 hours.</p>
+
+<hr />
+
+<h2>5. Ones to Watch</h2>
+
+<p><strong>pascalorg/editor</strong> (https://github.com/pascalorg/editor)
+At ~25,900 stars, this agent-first, browser-native authoring tool is MCP-enabled and exports IFC. It is not yet a replacement for production system-level detailing, but its scan-to-BIM capabilities for retrofit openings make it a high-potential evaluation candidate for Q1 2027.</p>
+
+<p><strong>solidcraft</strong> (~19,500 stars)
+This MCP-enabled geometry agent outputs fabrication-ready STEP files. Currently viable for custom brackets, anchors, and shims, but monitor for broader facade-system generative modules as the roadmap matures beyond hardware geometry.</p>
+
+<p><strong>MCP Servers for AEC Automation</strong>
+The Model Context Protocol integration across authoring, estimating, and fabrication tools is still stabilizing. Early wiring between IFC, quantities, and geometry agents is promising, but not yet robust enough for enterprise architecture. By mid-2027, this standard could enable an end-to-end autonomous pipeline from IFC to fabrication geometry to submittal package. Worth tracking closely but not deploying today.</p>
+
+</body>
+</html>
