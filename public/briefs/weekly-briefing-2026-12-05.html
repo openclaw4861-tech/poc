@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weekly Tech Briefing - 2026-12-05</title>
+    <style>
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; max-width: 800px; margin: 0 auto; padding: 20px; line-height: 1.6; }
+        h1 { color: #1a1a1a; border-bottom: 2px solid #007bff; padding-bottom: 10px; }
+        h2 { color: #333; margin-top: 30px; }
+        h3 { color: #555; }
+        .executive-summary { background: #f8f9fa; padding: 20px; border-left: 4px solid #007bff; margin: 20px 0; }
+        code { background: #f5f5f5; padding: 2px 6px; border-radius: 3px; }
+        pre { background: #f5f5f5; padding: 15px; border-radius: 8px; overflow-x: auto; }
+        a { color: #007bff; text-decoration: none; }
+        a:hover { text-decoration: underline; }
+        table { border-collapse: collapse; width: 100%; }
+        th, td { border: 1px solid #ddd; padding: 8px; text-align: left; }
+        th { background: #f5f5f5; }
+    </style>
+</head>
+<body>
+    <h1>Weekly Tech Briefing</h1>
+    <p><em>December 05, 2026</em></p>
+    <h1>Weekly Tech Briefing | December 05, 2026</h1>
+
+<h2>Executive Summary</h2>
+
+<p>AI agents are now a primary user class, and infrastructure built for human GUIs with bolted-on automation is obsolete; at the same time, frontier capability has collapsed to sub-$1,000 edge hardware that runs offline in the field. The greater risk is no longer wrong answers but unverifiable right answers, while adversarial attacks have shifted to file ingestion and poisoned vendor data. For PGC, this means procurement must switch to headless, MCP-addressable tools on short contracts, and every physical-world AI deployment requires deterministic classical fallbacks, recomputable records, and a permanent 20 to 30 percent verification overhead.</p>
+
+<h2>Top 10 Technology Trends</h2>
+
+<ol>
+<li><p><strong>Agent-Native Infrastructure.</strong> Headless tools with Model Context Protocol (MCP) servers, such as the Rust CAD engine forma and the agent-written language truss, treat autonomous agents as first-class users rather than adapting human GUIs. PGC should consider any vendor product lacking headless, agent-addressable endpoints to be immediate technical debt.</p></li>
+<li><p><strong>Edge AI Collapse.</strong> Frontier models such as the 326-million-parameter Lyra now train on single consumer GPUs, while local vision stacks like keystone and sub-$1,000 world models run inference without cloud connectivity. This makes cloud-tethered AI subscriptions a depreciating asset and puts real-time, offline capability on field tablets today.</p></li>
+<li><p><strong>Vision-Language-Action (VLA) Models.</strong> Systems like RoboLINE process egocentric video to reason about physical environments and direct action, enabling automated yard inspection and AR measurement from a first-person view. This collapses historical cost and data barriers for glazing field work.</p></li>
+<li><p><strong>Introspective Failure Prediction.</strong> Next-generation VLA models estimate their own uncertainty before acting, generating a machine-readable confidence signal. For PGC, this provides a hard trigger to route low-confidence measurements to human review or classical tools before fabrication.</p></li>
+<li><p><strong>Deterministic Classical Fallbacks.</strong> Every AI inference in a physical environment must be guarded by hard-coded, non-AI verification steps such as tape measures or CAD constraint checks. This is the minimum safety layer when human comprehension cannot keep pace with machine output.</p></li>
+<li><p><strong>Trust Engineering and Adversarial Ingestion.</strong> Attack surfaces have shifted from model outputs to inputs, including poisoned vendor files and honeypots like ArtexPot designed to trap agents. PGC needs sandboxed file intake, cryptographic checksums, and isolated honeypot review before any estimator or AI agent touches external data.</p></li>
+<li><p><strong>Unverifiable Right Answers.</strong> AI systems have produced novel mathematical results related to the smooth 4D Poincare conjecture at a scale humans can no longer verify in real time. The business risk is now intellectual debt: outputs that may be correct but exceed human capacity to check.</p></li>
+<li><p><strong>Recomputable Records.</strong> Audit trails are moving from static attestations like signed PDFs to records that carry a "proof you can recompute." PGC should require this format for vendor submittals and chain-of-custody logs instead of relying on counterparty promises.</p></li>
+<li><p><strong>Interface Dissolution.</strong> Interaction is shifting from "open an app" to ambient, unsolicited results such as auto-generated depth tags and universal dictation. This makes verification a permanent, ambient burden rather than a transitional problem.</p></li>
+<li><p><strong>Short-Life Procurement.</strong> Cloud AI features have a roughly 12-month half-life because capability is collapsing to cheap local hardware and open protocols. PGC must refuse AI tool subscriptions longer than one year and demand headless, MCP-addressable endpoints in every procurement decision.</p></li>
+</ol>
+
+<h2>Trend Overlaps</h2>
+
+<ul>
+<li><strong>Agent-native infrastructure + Edge AI collapse + Short-life procurement:</strong> Agents require headless endpoints; those endpoints must run on local hardware; therefore procurement must reject cloud-locked, GUI-centric, multi-year contracts in favor of open, local, agent-addressable stacks that retain value.</li>
+<li><strong>VLA + Introspective failure prediction + Deterministic fallbacks:</strong> Physical-world AI can act on job sites, but only if it first checks its own confidence and then automatically routes low-confidence states to classical tools like tape measures or CAD constraints, preventing unrecoverable fabrication errors.</li>
+<li><strong>Trust engineering + Unverifiable right answers + Recomputable records + Interface dissolution:</strong> As AI generates ambient, unsolicited results that humans cannot manually verify, the only viable defense is cryptographic sandboxing at ingestion and requiring every deliverable to carry a proof that can be independently recomputed rather than trusted.</li>
+</ul>
+
+<h2>MVP Experiments</h2>
+
+<ol>
+<li><p><strong>Offline Tablet Yard Count.</strong> Load a local vision model onto one GPU-enabled rugged tablet. Position it at the materials yard gate for one full day to count glass rack and truck movements. Compare its tally against the manual log at shift end to measure offline inference accuracy and latency without any cloud connection.</p></li>
+<li><p><strong>Vendor File Honeypot Drill.</strong> Take the next five inbound vendor CAD or PDF submittals and open them inside an isolated virtual machine with no network access. Verify cryptographic checksums if provided; if absent, flag procurement to require them before any AI agent or estimator opens the files. Document sandbox escape risk.</p></li>
+<li><p><strong>AR-to-Tape Variance Test.</strong> On one active job site, use a phone-based depth or AR measurement tool on three window openings, record the tool's confidence score, then immediately verify with a manual tape measure. If the tool's confidence falls below threshold, default to the tape measurement. Record the variance to set a production confidence threshold.</p></li>
+</ol>
+
+<h2>Strategic Implications for PGC</h2>
+
+<ul>
+<li><strong>Measurement and fabrication:</strong> Automated take-off and AR measurement can compress the bidding and ordering cycle, but every dimension that reaches fabrication must include a deterministic fallback stamp and a recomputable proof. Custom glass is unforgiving; an unverifiable right answer is as dangerous as a wrong one.</li>
+<li><strong>Field operations:</strong> Rugged tablets running local transcription and vision models eliminate cloud dependency on remote sites with poor connectivity. Crews can conduct offline safety and materials checks at the yard gate or in the field without subscription lag or data leakage.</li>
+<li><strong>Vendor and technology procurement:</strong> PGC must stop signing multi-year AI feature subscriptions. Closed, GUI-centric tools that cannot be addressed by headless agents will become stranded assets within 12 months. Procurement should require MCP-compatible endpoints and recomputable deliverables as standard terms.</li>
+<li><strong>Risk and trust architecture:</strong> File ingestion is now the primary attack vector. Every vendor submittal must pass through a sandboxed honeypot environment before an estimator or agent touches it. PGC should treat trust engineering as a core operations discipline, not an IT afterthought, and budget a permanent 20 to 30 percent verification overhead on all AI-assisted outputs.</li>
+</ul>
+
+</body>
+</html>

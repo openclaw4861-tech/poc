@@ -14,6 +14,14 @@ interface Brief {
 
 const briefs: Brief[] = [
   {
+    title: "Weekly Tech Briefing — December 05, 2026",
+    date: "December 05, 2026",
+    type: "tech",
+    description: "AI agents replace human GUIs, sub-$1k edge hardware runs models offline, and adversarial threats shift to data poisoning and unverifiable answers",
+    file: "/briefs/weekly-briefing-2026-12-05.html",
+    badge: "Latest"
+  },
+  {
     title: "Construction Software Brief — December 02, 2026",
     date: "December 02, 2026",
     type: "software",
@@ -35,7 +43,7 @@ const briefs: Brief[] = [
     type: "tech",
     description: "Portable AI enables cloud-free field agents on tablets but GPS spoofing and adversarial outputs make location and vendor files liabilities",
     file: "/briefs/weekly-briefing-2026-11-28.html",
-    badge: "Latest"
+    badge: ""
   },
   {
     title: "Construction Software Brief — November 25, 2026",
