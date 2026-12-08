@@ -14,6 +14,14 @@ interface Brief {
 
 const briefs: Brief[] = [
   {
+    title: "Futurist Technology Brief — December 08, 2026",
+    date: "December 08, 2026",
+    type: "futurist",
+    description: "Industrial value shifts to narrow auditable physical AI retrofitted onto legacy equipment",
+    file: "/briefs/futurist-brief-2026-12-08.html",
+    badge: "Latest"
+  },
+  {
     title: "Weekly Tech Briefing — December 05, 2026",
     date: "December 05, 2026",
     type: "tech",
@@ -35,7 +43,7 @@ const briefs: Brief[] = [
     type: "futurist",
     description: "Signals indicate a shift from generalist AI to narrow verifiable systems in auditable domains and capital flows to physical intelligence retrofit",
     file: "/briefs/futurist-brief-2026-12-01.html",
-    badge: "Latest"
+    badge: ""
   },
   {
     title: "Weekly Tech Briefing — November 28, 2026",
