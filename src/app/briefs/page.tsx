@@ -14,6 +14,14 @@ interface Brief {
 
 const briefs: Brief[] = [
   {
+    title: "Construction Software Brief — December 09, 2026",
+    date: "December 09, 2026",
+    type: "software",
+    description: "ThatOpen web-ifc displaces Autodesk Forge as IfcOpenShell Bonsai and OpenProject mature in open-source glazing and facade workflows",
+    file: "/briefs/software-brief-2026-12-09.html",
+    badge: "Latest"
+  },
+  {
     title: "Futurist Technology Brief — December 08, 2026",
     date: "December 08, 2026",
     type: "futurist",
@@ -35,7 +43,7 @@ const briefs: Brief[] = [
     type: "software",
     description: "Browser-native open-source AEC tools like ThatOpen's web-ifc are replacing traditional per-seat licensing models",
     file: "/briefs/software-brief-2026-12-02.html",
-    badge: "Latest"
+    badge: ""
   },
   {
     title: "Futurist Technology Brief — December 01, 2026",

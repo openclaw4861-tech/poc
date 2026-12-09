@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Construction Software Brief - 2026-12-09</title>
+    <style>
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; max-width: 800px; margin: 0 auto; padding: 20px; line-height: 1.6; }
+        h1 { color: #1a1a1a; border-bottom: 2px solid #007bff; padding-bottom: 10px; }
+        h2 { color: #333; margin-top: 30px; }
+        h3 { color: #555; }
+        .executive-summary { background: #f8f9fa; padding: 20px; border-left: 4px solid #007bff; margin: 20px 0; }
+        code { background: #f5f5f5; padding: 2px 6px; border-radius: 3px; }
+        pre { background: #f5f5f5; padding: 15px; border-radius: 8px; overflow-x: auto; }
+        a { color: #007bff; text-decoration: none; }
+        a:hover { text-decoration: underline; }
+        table { border-collapse: collapse; width: 100%; }
+        th, td { border: 1px solid #ddd; padding: 8px; text-align: left; }
+        th { background: #f5f5f5; }
+    </style>
+</head>
+<body>
+    <h1>Construction Software Brief</h1>
+    <p><em>December 09, 2026</em></p>
+    <p>Weekly Construction Software Briefing
+December 09, 2026</p>
+
+<p>To: Steve Watts, CEO, Pacific Glazing Corporation
+From: Software Evaluation Group
+Subject: Next-Gen Glazing and Facade Software Intelligence</p>
+
+<p>Executive Summary</p>
+
+<p>The open-source infrastructure for glazing and facade workflows has reached a tipping point this quarter. ThatOpen's web-ifc engine has displaced Autodesk Forge as the default for browser-native model review, while IfcOpenShell's Bonsai tooling and OpenProject have matured into production-ready replacements for Bluebeam markup and per-seat project management licenses. For PGC, this means immediate, zero-license options are now viable for federated BIM review, curtain-wall QTO, and field deviation analysis without waiting for 2027 agent-native authoring tools.</p>
+
+<p>Top 10 Software Developments</p>
+
+<ol>
+<li><p>ThatOpen/web-ifc (https://github.com/ThatOpen/web-ifc)
+Now at 500k-600k weekly npm downloads, this WebAssembly-based IFC engine has displaced Autodesk Forge for browser-native federated model review. Relevance for PGC: Eliminate per-seat viewer licenses and run coordination in any modern browser.</p></li>
+<li><p>OpenProject (https://github.com/opf/openproject)
+This 18k-star self-hosted platform added native BCF/IFC issue tracking, making it a direct replacement for Procore. Relevance for PGC: Remove per-seat PM costs and link RFIs directly to glazing clash points in the model.</p></li>
+<li><p>IfcOpenShell/Bonsai (https://github.com/IfcOpenShell/IfcOpenShell)
+The overlooked production workhorse now offers ifccsv, ifcclash, ifcdiff, and native QTO editing purpose-built for curtain-wall objects. Relevance for PGC: Run model-based quantity takeoffs and clash checks without Navisworks or Solibri fees.</p></li>
+<li><p>openbim-components (https://github.com/ThatOpen/engine-components)
+Browser-native QTO components extract quantities directly from IFC geometry. Relevance for PGC: Retire Bluebeam-dependent PDF markup for glazing takeoffs by letting estimators query lengths and areas inside the federated model.</p></li>
+<li><p>FreeCAD (https://github.com/FreeCAD/FreeCAD)
+At 36k stars, it remains the most mature open-source parametric modeler for facade panel and framing geometry. Relevance for PGC: Export fabrication-ready STEP files for mullions, brackets, and custom clips without SolidWorks or Inventor licenses.</p></li>
+<li><p>OpenDroneMap (https://github.com/OpenDroneMap/ODM)
+The zero-license photogrammetry pipeline supports streamlined facade elevation capture. Relevance for PGC: Generate dense point clouds of installed glazing elevations for as-built verification without paying for Pix4D or Bentley ContextCapture.</p></li>
+<li><p>CloudCompare (https://github.com/CloudCompare/CloudCompare)
+This open-source point-cloud editor pairs with ODM for deviation analysis. Relevance for PGC: Compare drone-captured elevation point clouds against design IFCs to report panel alignment tolerances.</p></li>
+<li><p>PDF-to-QTO Pilot Stack: pdfplumber (https://github.com/jsvine/pdfplumber) and Docling (https://github.com/docling-project/docling)
+These tools extract structured schedule data from glazing cut-sheet PDFs. Relevance for PGC: Automate the transfer of glass schedules and frame dimensions into estimating spreadsheets, with cross-checking against IFC properties.</p></li>
+<li><p>xeokit Scoped Migration (https://github.com/xeokit/xeokit-sdk)
+The engine migrated to @xeokit/* scoped packages and remains an active alternative to web-ifc. Relevance for PGC: Maintain a fallback or secondary engine option if vendor consolidation around ThatOpen creates bottlenecks.</p></li>
+<li><p>AGPL License Diligence Warning: PyMuPDF (https://github.com/pymupdf/PyMuPDF) and OpenDroneMap
+Both projects carry AGPL copyleft obligations. Relevance for PGC: Avoid legal exposure if these are embedded in internal tools without releasing source; prioritize pdfplumber (MIT) or verify compliance before deployment.</p></li>
+</ol>
+
+<p>Open Source Spotlight</p>
+
+<p>IfcOpenShell/Bonsai (https://github.com/IfcOpenShell/IfcOpenShell)
+Setup Complexity: Moderate. Requires Python 3.11+ or the Blender-based Bonsai UI. CLI tools install via pip; Bonsai is a Blender add-on.
+Maturity Assessment: Production-grade. ifccsv and ifcclash are battle-tested on large facade models. The curtain-wall QTO workflow is actively maintained and documented. This is not experimental; it is ready for daily estimating and coordination.</p>
+
+<p>OpenProject (https://github.com/opf/openproject)
+Setup Complexity: Low. Official Docker Compose file enables self-hosting on internal infrastructure in under an hour. LDAP and email integration are standard.
+Maturity Assessment: Production-ready. With 18k stars and enterprise backing, the BCF sync is stable enough to replace per-seat SaaS PM licenses immediately. Suitable for PGC project managers and field supers who need issue tracking tied to model locations.</p>
+
+<p>FreeCAD (https://github.com/FreeCAD/FreeCAD)
+Setup Complexity: Moderate-to-High. Desktop install is straightforward, but parametric facade modeling requires PartDesign and Assembly workbench fluency. STEP export is reliable once geometry is clean.
+Maturity Assessment: Stable for geometry authoring. The UI lags behind commercial CAD, but the kernel handles extrusions, booleans, and frame profiling accurately. Best assigned to PGC detailers or a fabrication planner rather than casual users.</p>
+
+<p>Try It This Week</p>
+
+<p>These are low-friction, zero-commitment tests that require no enterprise contracts.</p>
+
+<ol>
+<li><p>Extract curtain-wall QTOs with IfcOpenShell: Install the Python package (<code>pip install ifcopenshell</code>), run <code>ifccsv</code> on your current project's IFC to export all <code>IfcCurtainWall</code> quantities to CSV, and compare the output against your manual takeoff in under 30 minutes.</p></li>
+<li><p>Self-host one project in OpenProject: Deploy the official Docker Compose stack on a PGC server, create a single pilot project, and import a BCF zip from a recent clash detection report to test browser-based issue tracking without Procore.</p></li>
+<li><p>Automate a glazing schedule read: Use <code>pdfplumber</code> in a local Python script to pull tables from a supplier PDF cut sheet, then use <code>docling</code> to structure the output. Cross-reference three random line items against your IFC properties to benchmark extraction accuracy.</p></li>
+<li><p>Browser-native IFC review: Load your federated architectural IFC into the ThatOpen web-ifc demo to verify curtain wall elevations and perform markup-free quantity verification in Chrome or Edge without installing software.</p></li>
+</ol>
+
+<p>Ones to Watch</p>
+
+<p>pascalorg/editor (https://github.com/pascalorg/editor)
+An agent-native CAD backend with emerging IFC semantics, gaining attention for headless geometry authoring. It is deployment-early for production facade work today, but signals where generative design pricing and architecture are heading in 2027. Assign a pipeline engineer to track monthly releases.</p>
+
+<p>solidcraft (https://github.com/solidcraft)
+A Rust-based geometry kernel promising fast booleans and mesh handling. Deployment is early and no native IFC STEP mapping exists yet. Worth monitoring for future fabrication pipeline speed, but not for immediate Revit or FreeCAD replacement.</p>
+
+<p>sculta (https://github.com/sculta)
+Another Rust kernel in the same cohort as solidcraft. Similar limitations around IFC authoring schemas. Treat as a 2027 trajectory indicator for high-performance model servers rather than a 2026 production tool.</p>
+
+</body>
+</html>
