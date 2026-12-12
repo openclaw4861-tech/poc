@@ -14,6 +14,14 @@ interface Brief {
 
 const briefs: Brief[] = [
   {
+    title: "Weekly Tech Briefing — December 12, 2026",
+    date: "December 12, 2026",
+    type: "tech",
+    description: "AI commoditization shifts advantage to infrastructure and verification rigor while agent-native endpoints replace traditional software interfaces",
+    file: "/briefs/weekly-briefing-2026-12-12.html",
+    badge: "Latest"
+  },
+  {
     title: "Construction Software Brief — December 09, 2026",
     date: "December 09, 2026",
     type: "software",
@@ -35,7 +43,7 @@ const briefs: Brief[] = [
     type: "tech",
     description: "AI agents replace human GUIs, sub-$1k edge hardware runs models offline, and adversarial threats shift to data poisoning and unverifiable answers",
     file: "/briefs/weekly-briefing-2026-12-05.html",
-    badge: "Latest"
+    badge: ""
   },
   {
     title: "Construction Software Brief — December 02, 2026",
