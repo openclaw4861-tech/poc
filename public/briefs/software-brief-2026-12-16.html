@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Construction Software Brief - 2026-12-16</title>
+    <style>
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; max-width: 800px; margin: 0 auto; padding: 20px; line-height: 1.6; }
+        h1 { color: #1a1a1a; border-bottom: 2px solid #007bff; padding-bottom: 10px; }
+        h2 { color: #333; margin-top: 30px; }
+        h3 { color: #555; }
+        .executive-summary { background: #f8f9fa; padding: 20px; border-left: 4px solid #007bff; margin: 20px 0; }
+        code { background: #f5f5f5; padding: 2px 6px; border-radius: 3px; }
+        pre { background: #f5f5f5; padding: 15px; border-radius: 8px; overflow-x: auto; }
+        a { color: #007bff; text-decoration: none; }
+        a:hover { text-decoration: underline; }
+        table { border-collapse: collapse; width: 100%; }
+        th, td { border: 1px solid #ddd; padding: 8px; text-align: left; }
+        th { background: #f5f5f5; }
+    </style>
+</head>
+<body>
+    <h1>Construction Software Brief</h1>
+    <p><em>December 16, 2026</em></p>
+    <p>Weekly Construction Software Briefing<br />
+To: Steve Watts, CEO, Pacific Glazing Corporation<br />
+Date: December 16, 2026<br />
+Re: Open-Source AEC Transition &amp; Glazing Workflow Opportunities</p>
+
+<hr />
+
+<h2>1. Executive Summary</h2>
+
+<p>The open-source AEC stack has reached an inflection point where browser-native IFC review, curtain-wall quantity takeoff, and reality-capture deviation analysis are all viable without legacy per-seat licenses. ThatOpen's web-ifc engine is now the default for new IFC tools, while IfcOpenShell's Bonsai addon delivers production-ready curtain-wall QTO and field-deviation checks directly inside Blender. For internal coordination, OpenProject with native BCF/IFC issue tracking can replace paid PM seats without forcing a move away from GC-mandated Procore instances. Looking ahead, agent-native authoring tools shipping MCP servers signal a coming shift toward automated fabrication prep, though these remain pre-production today.</p>
+
+<hr />
+
+<h2>2. Top 10 Software Developments</h2>
+
+<ol>
+<li><p><strong>ThatOpen / web-ifc</strong> — https://github.com/ThatOpen/web-ifc<br />
+This browser-native IFC engine now sees 578,922 weekly npm downloads and has become the default foundation for new model review tools. For PGC, it removes per-seat license barriers when reviewing federated architectural models during preconstruction and coordination.</p></li>
+<li><p><strong>IfcOpenShell / Bonsai</strong> — https://github.com/IfcOpenShell/IfcOpenShell<br />
+A production-ready Blender addon that runs curtain-wall quantity takeoff, rule-based model checking, and field-deviation workflows. PGC estimators can extract glazed opening counts, panel areas, and frame lengths directly from IFC files without owning Revit or Navisworks licenses.</p></li>
+<li><p><strong>OpenProject</strong> — https://github.com/opf/openproject<br />
+An open-source project management platform with native BCF and IFC issue tracking. PGC can eliminate internal PM license costs by routing internal coordination and clash issues through OpenProject while still operating inside GC-mandated Procore instances.</p></li>
+<li><p><strong>CloudCompare</strong> — https://github.com/CloudCompare/CloudCompare<br />
+A mature open-source point cloud and mesh processing application. PGC field crews and VDC staff can use it to replace ReCap and RealWorks for as-built deviation analysis on unitized facade installations.</p></li>
+<li><p><strong>OpenDroneMap (ODM)</strong> — https://github.com/OpenDroneMap/ODM<br />
+An open photogrammetry pipeline that turns drone imagery into georeferenced point clouds. PGC can pair ODM site captures with CloudCompare to verify facade installation tolerances and catch field deviations without proprietary reality-capture subscriptions.</p></li>
+<li><p><strong>xeokit</strong> — https://github.com/xeokit/xeokit-sdk<br />
+A lightweight browser BIM viewer that is actively maintained under new <code>@xeokit/*</code> scoped npm packages. PGC can embed or share facade and curtain-wall models with architects and engineers via a web link, avoiding heavy desktop viewer deployments.</p></li>
+<li><p><strong>unstructured-io</strong> — https://github.com/Unstructured-IO/unstructured<br />
+A document ingestion library designed to pair with local LLMs for parsing technical specs. PGC estimators can automate extraction of Division 08 glazing, fenestration, and sealant requirements from PDF spec books during the bidding phase.</p></li>
+<li><p><strong>PyMuPDF</strong> — https://github.com/pymupdf/PyMuPDF<br />
+A Python library for high-performance PDF parsing, text extraction, and drawing analysis. PGC can script PDF takeoffs today by iterating through glazing shop drawings and architectural sheets to pull dimensions, annotations, and schedules into spreadsheets.</p></li>
+<li><p><strong>Assimp</strong> — https://github.com/assimp/assimp<br />
+The Open Asset Import Library supports translation between dozens of 3D fabrication formats. PGC can automate conversion of BIM geometry into STEP or IGES files for CNC fabrication of custom brackets, clips, and panel details.</p></li>
+<li><p><strong>Ladybug Tools</strong> — https://github.com/ladybug-tools/ladybug<br />
+An open-source facade performance simulation ecosystem that drives Radiance and EnergyPlus engines. PGC can run thermal and daylight studies on curtain-wall options during design-assist engagements, adding engineering credibility without paid simulation licenses.</p></li>
+</ol>
+
+<hr />
+
+<h2>3. Open Source Spotlight</h2>
+
+<p><strong>IfcOpenShell / Bonsai</strong><br />
+GitHub: https://github.com/IfcOpenShell/IfcOpenShell<br />
+Maturity: Production-ready for curtain-wall QTO, rule-based model checking, and field-deviation workflows.<br />
+Setup Complexity: Medium. Requires installing Blender and the Bonsai addon, plus familiarity with IFC entity types. The payoff is immediate: estimators can run <code>ifcopenshell.util.cost</code> scripts to extract glazing quantities and perform deviation checks without a BIM authoring license.</p>
+
+<p><strong>ThatOpen / web-ifc</strong><br />
+GitHub: https://github.com/ThatOpen/web-ifc<br />
+Maturity: Dominant default for browser-native IFC with 578,922 weekly npm downloads, but flagged for bus-factor risk at version 0.0.81.<br />
+Setup Complexity: Low for development staff. An npm install and a web canvas are enough to begin rendering federated models. PGC should treat this as a fast path to zero-license internal model review while tracking the project's governance.</p>
+
+<p><strong>OpenProject</strong><br />
+GitHub: https://github.com/opf/openproject<br />
+Maturity: Enterprise-grade and credible as an internal replacement for per-seat PM licenses. It will not displace GC-mandated Procore, but it removes the need for duplicate internal seats.<br />
+Setup Complexity: Medium. A Docker or cloud-hosted instance is straightforward to deploy, though BCF/IFC module configuration needs IT coordination. Ideal for internal issue tracking and preconstruction coordination.</p>
+
+<hr />
+
+<h2>4. Try It This Week</h2>
+
+<ul>
+<li><p><strong>ThatOpen web-ifc model review</strong>: Ask your VDC lead to load an active architectural IFC into the ThatOpen browser demo and verify basic navigation, sectioning, and property inspection. Goal: confirm whether zero-license federated review meets PGC's internal coordination standards.</p></li>
+<li><p><strong>PyMuPDF takeoff script</strong>: Have an estimator install PyMuPDF via pip and write a short Python script to parse a current glazing drawing PDF. Target: extract one schedule or automatically count panel annotations to benchmark against manual methods.</p></li>
+<li><p><strong>OpenProject BCF pilot</strong>: Deploy a trial OpenProject instance and create one BCF issue from an IFC clash or field observation. Limit the pilot to internal staff only to prove workflow before expanding as a Procore-complement.</p></li>
+<li><p><strong>Bonsai parallel QTO</strong>: Install Blender and the Bonsai addon, import one project's IFC, and run a curtain-wall quantity takeoff using <code>ifcopenshell.util.cost</code>. Run this parallel to the existing manual takeoff to validate accuracy.</p></li>
+</ul>
+
+<hr />
+
+<h2>5. Ones to Watch</h2>
+
+<ul>
+<li><p><strong>Sculta</strong> — https://github.com/sculta<br />
+An agent-native authoring tool shipping an MCP server for automated geometry generation. Still pre-production and APIs are unstable, but early momentum suggests future use for rapid bracket and panel optioneering.</p></li>
+<li><p><strong>SolidCraft</strong> — https://github.com/solidcraft<br />
+An emerging agent-native design environment with MCP integration aimed at facade and mechanical components. Not yet ready for live projects, but worth tracking for automated fabrication prep once the API stabilizes.</p></li>
+<li><p><strong>pascalorg/editor</strong> — https://github.com/pascalorg/editor<br />
+A code-first editor with MCP server support for AEC authoring. Currently experimental and lacks stable release tagging, though it shows promise for scripted facade optioneering and parametric generation workflows.</p></li>
+</ul>
+
+</body>
+</html>

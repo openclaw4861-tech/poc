@@ -14,6 +14,14 @@ interface Brief {
 
 const briefs: Brief[] = [
   {
+    title: "Construction Software Brief — December 16, 2026",
+    date: "December 16, 2026",
+    type: "software",
+    description: "Open-source AEC tools enable browser-native IFC review, curtain-wall takeoffs and reality-capture analysis for glazing without legacy per-seat licenses",
+    file: "/briefs/software-brief-2026-12-16.html",
+    badge: "Latest"
+  },
+  {
     title: "Futurist Technology Brief — December 15, 2026",
     date: "December 15, 2026",
     type: "futurist",
@@ -35,7 +43,7 @@ const briefs: Brief[] = [
     type: "software",
     description: "ThatOpen web-ifc displaces Autodesk Forge as IfcOpenShell Bonsai and OpenProject mature in open-source glazing and facade workflows",
     file: "/briefs/software-brief-2026-12-09.html",
-    badge: "Latest"
+    badge: ""
   },
   {
     title: "Futurist Technology Brief — December 08, 2026",
