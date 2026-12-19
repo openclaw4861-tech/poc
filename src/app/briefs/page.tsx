@@ -14,6 +14,14 @@ interface Brief {
 
 const briefs: Brief[] = [
   {
+    title: "Weekly Tech Briefing — December 19, 2026",
+    date: "December 19, 2026",
+    type: "tech",
+    description: "Agent interoperability standard and $800 offline AI emerged as visual capture replaced software integration creating liability gaps in fabrication",
+    file: "/briefs/weekly-briefing-2026-12-19.html",
+    badge: "Latest"
+  },
+  {
     title: "Construction Software Brief — December 16, 2026",
     date: "December 16, 2026",
     type: "software",
@@ -35,7 +43,7 @@ const briefs: Brief[] = [
     type: "tech",
     description: "AI commoditization shifts advantage to infrastructure and verification rigor while agent-native endpoints replace traditional software interfaces",
     file: "/briefs/weekly-briefing-2026-12-12.html",
-    badge: "Latest"
+    badge: ""
   },
   {
     title: "Construction Software Brief — December 09, 2026",
