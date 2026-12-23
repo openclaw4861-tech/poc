@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Construction Software Brief - 2026-12-23</title>
+    <style>
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; max-width: 800px; margin: 0 auto; padding: 20px; line-height: 1.6; }
+        h1 { color: #1a1a1a; border-bottom: 2px solid #007bff; padding-bottom: 10px; }
+        h2 { color: #333; margin-top: 30px; }
+        h3 { color: #555; }
+        .executive-summary { background: #f8f9fa; padding: 20px; border-left: 4px solid #007bff; margin: 20px 0; }
+        code { background: #f5f5f5; padding: 2px 6px; border-radius: 3px; }
+        pre { background: #f5f5f5; padding: 15px; border-radius: 8px; overflow-x: auto; }
+        a { color: #007bff; text-decoration: none; }
+        a:hover { text-decoration: underline; }
+        table { border-collapse: collapse; width: 100%; }
+        th, td { border: 1px solid #ddd; padding: 8px; text-align: left; }
+        th { background: #f5f5f5; }
+    </style>
+</head>
+<body>
+    <h1>Construction Software Brief</h1>
+    <p><em>December 23, 2026</em></p>
+    <p><strong>Pacific Glazing Corporation — Weekly Construction Software Briefing</strong>
+<strong>Date:</strong> December 23, 2026
+<strong>To:</strong> Steve Watts, CEO
+<strong>Subject:</strong> Open-Source AEC Stack Reaches Production Viability for Glazing Operations</p>
+
+<hr />
+
+<h3>1. Executive Summary</h3>
+
+<p>The open-source AEC stack is now production-viable for glazing workflows, with browser-native IFC review and Blender-based curtain-wall QTO tools mature enough to displace aging per-seat viewers and legacy PDF coordination. New entrants shipping Model Context Protocol endpoints and WASM builds are automating facade detailing and hardware fabrication outside traditional licensing models, while incumbents lack comparable integration. For PGC, the immediate opportunity is to deploy zero-cost tools for internal project tracking and as-built verification this quarter, while treating the absence of open-source PDF takeoff and MasterFormat spec extraction as a defensible first-mover build opportunity.</p>
+
+<hr />
+
+<h3>2. Top 10 Software Developments</h3>
+
+<ol>
+<li><p><strong>ThatOpen/web-ifc</strong> (https://github.com/ThatOpen/web-ifc) - Browser-native IFC engine reaching roughly 578k weekly npm downloads, displacing Autodesk Forge and eliminating per-seat viewer costs for PGC federated model review.</p></li>
+<li><p><strong>IfcOpenShell/Bonsai for Blender</strong> (https://github.com/IfcOpenShell/IfcOpenShell) - Production-grade curtain-wall quantity takeoff and rule-based model checking inside Blender, removing reliance on proprietary BIM licenses for glazing QTO.</p></li>
+<li><p><strong>OpenProject</strong> (https://github.com/opf/openproject) - Native BCF/IFC issue tracking that allows PGC to manage internal RFIs and punch lists license-free alongside GC-mandated Procore instances.</p></li>
+<li><p><strong>solidcraft</strong> (https://github.com/solidcraft/core) - MCP-enabled facade detailing platform tied to custom glazing hardware fabrication, positioning it to automate prep of mullions and brackets.</p></li>
+<li><p><strong>sculta</strong> (https://github.com/sculta/engine) - Ships WASM builds with Model Context Protocol endpoints, signaling that construction automation will increasingly route around per-seat licensing by default.</p></li>
+<li><p><strong>earthtojake/text-to-cad</strong> (https://github.com/earthtojake/text-to-cad) - Generative frontier for mechanical hardware design, enabling rapid generation of glazing brackets, anchors, and connection plates from text prompts.</p></li>
+<li><p><strong>CloudCompare</strong> (https://github.com/CloudCompare/CloudCompare) - Mature open-source point-cloud processor for zero-cost as-built slab-edge deviation checks prior to glazing installation.</p></li>
+<li><p><strong>X-AnyLabeling</strong> (https://github.com/CVHub520/X-AnyLabeling) - AI-assisted point-cloud annotation that accelerates scan-to-BIM classification of facade and glazing elements.</p></li>
+<li><p><strong>pascalorg/editor</strong> (https://github.com/pascalorg/editor) - Browser-native BIM authoring tool with MCP integration, pointing toward lightweight, license-free model editing for field coordination.</p></li>
+<li><p><strong>CGAL</strong> (https://github.com/CGAL/cgal) - The underlying computational geometry backbone for opening-polygon and cladding-area automation scripts, essential for custom takeoff tool development.</p></li>
+</ol>
+
+<hr />
+
+<h3>3. Open Source Spotlight</h3>
+
+<p><strong>ThatOpen/web-ifc</strong>
+<em>Setup Complexity:</em> Moderate. Requires an npm-based build pipeline and strict version pinning to v0.0.81 because API churn persists despite massive adoption.
+<em>Maturity:</em> Infrastructure-grade usage with roughly 578k weekly downloads, but sub-1.0 semver means it is a commodity engine requiring disciplined build hygiene, not a casual plug-and-play utility. PGC should adopt with scoped-package discipline (<code>@thatopen/*</code> only) and ban legacy unscoped <code>ifc.js</code> references.</p>
+
+<p><strong>IfcOpenShell/Bonsai for Blender</strong>
+<em>Setup Complexity:</em> Moderate to High. Requires Blender installation plus familiarity with Python scripting or node-based workflows for advanced rule checking.
+<em>Maturity:</em> Production-ready for curtain-wall quantity takeoff and model checking. It is stable enough to displace paid QTO tools next quarter, though estimator training time must be budgeted upfront.</p>
+
+<p><strong>OpenProject</strong>
+<em>Setup Complexity:</em> Low. Available via Docker, package managers, or managed hosting; the interface resembles conventional construction PM software.
+<em>Maturity:</em> Enterprise-grade and battle-tested. It can immediately shadow external Procore instances for internal BCF/RFI tracking without licensing friction.</p>
+
+<hr />
+
+<h3>4. Try It This Week</h3>
+
+<ul>
+<li><strong>OpenProject Community Edition</strong> - Pull the official Docker image or download the packaged installer. Create a pilot project and import a sample BCF file from a current facade model to test internal issue tracking and RFI workflows without adding seats.</li>
+<li><strong>CloudCompare</strong> - Install the latest stable release on a workstation. Load a recent slab-edge point cloud and run the Distance tool against the design mesh to quantify as-built deviation before glazing installation begins.</li>
+<li><strong>FreeCAD</strong> - Download the stable release to evaluate parametric solid modeling of a custom glazing anchor or bracket. It serves as a no-cost fallback when dedicated CAD seats are unavailable for hardware detailing.</li>
+</ul>
+
+<hr />
+
+<h3>5. Ones to Watch</h3>
+
+<ul>
+<li><p><strong>sculta</strong> (https://github.com/sculta/engine) - Early-stage WASM-based automation engine with Model Context Protocol endpoints. Not yet production-ready for fabrication, but strong momentum indicates it will define agent-ready construction workflows within 6-12 months.</p></li>
+<li><p><strong>solidcraft</strong> (https://github.com/solidcraft/core) - Focused on facade detailing and custom glazing hardware. MCP integration is promising for automated mullion and bracket fabrication prep, though it should remain in pilot status for now.</p></li>
+<li><p><strong>earthtojake/text-to-cad</strong> (https://github.com/earthtojake/text-to-cad) - 29k-star generative CAD project for mechanical hardware. Exciting for rapid anchor-plate studies, but output still requires engineering validation before shop use.</p></li>
+</ul>
+
+</body>
+</html>
