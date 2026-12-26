@@ -14,6 +14,14 @@ interface Brief {
 
 const briefs: Brief[] = [
   {
+    title: "Weekly Tech Briefing — December 26, 2026",
+    date: "December 26, 2026",
+    type: "tech",
+    description: "Briefing covers collapsed engineering pipelines, AI attractor states, and GUI-colonizing agents requiring deterministic non-LLM guardrails",
+    file: "/briefs/weekly-briefing-2026-12-26.html",
+    badge: "Latest"
+  },
+  {
     title: "Construction Software Brief — December 23, 2026",
     date: "December 23, 2026",
     type: "software",
@@ -35,7 +43,7 @@ const briefs: Brief[] = [
     type: "tech",
     description: "Agent interoperability standard and $800 offline AI emerged as visual capture replaced software integration creating liability gaps in fabrication",
     file: "/briefs/weekly-briefing-2026-12-19.html",
-    badge: "Latest"
+    badge: ""
   },
   {
     title: "Construction Software Brief — December 16, 2026",
